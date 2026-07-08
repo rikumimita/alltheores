@@ -1,0 +1,1 @@
+Data-only jar rebuilt for alltheores; functional jar requires Gradle/NeoForge dependency resolution.
